@@ -7,3 +7,4 @@ dist-newstyle/
 *.o
 *.hi
 *.pdf
+.DS_Store
