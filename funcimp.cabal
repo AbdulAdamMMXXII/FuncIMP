@@ -1,0 +1,33 @@
+cabal-version:      3.0
+name:               funcimp
+version:            0.1.0.0
+build-type:         Simple
+
+library
+  hs-source-dirs:   src
+  exposed-modules:
+      AST
+      Interpreter
+      Lexer
+      Parser
+  build-depends:
+      base >=4.17 && <5,
+      containers
+  default-language: Haskell2010
+
+executable funcimp
+  hs-source-dirs:   app
+  main-is:          Main.hs
+  build-depends:
+      base >=4.17 && <5,
+      funcimp
+  default-language: Haskell2010
+
+test-suite funcimp-tests
+  type:             exitcode-stdio-1.0
+  hs-source-dirs:   test
+  main-is:          Test.hs
+  build-depends:
+      base >=4.17 && <5,
+      funcimp
+  default-language: Haskell2010

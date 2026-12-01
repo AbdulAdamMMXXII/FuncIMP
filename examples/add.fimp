@@ -1,0 +1,8 @@
+// Addition: main(a, b) returns a + b.
+fun add(a, b) {
+    return a + b;
+}
+
+fun main(a, b) {
+    return add(a, b);
+}

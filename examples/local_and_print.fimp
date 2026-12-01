@@ -1,0 +1,8 @@
+// Distinctive feature: expression-local definitions avoid temporary globals.
+fun main(n) {
+    var answer := let doubled = n * 2 in
+                  let offset = doubled + 3 in
+                  offset * offset;
+    print(answer);
+    return answer;
+}

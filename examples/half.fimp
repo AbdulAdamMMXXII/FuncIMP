@@ -1,0 +1,4 @@
+// Integer division gives the floor for non-negative inputs.
+fun main(n) {
+    return n / 2;
+}

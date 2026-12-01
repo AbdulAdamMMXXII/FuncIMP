@@ -1,0 +1,9 @@
+/funcimp
+*.o
+*.hi
+*.pdf
+/funcimp
+dist-newstyle/
+*.o
+*.hi
+*.pdf
